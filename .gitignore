@@ -1,0 +1,26 @@
+# IDE settings
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Build directories
+build/
+dist/
+out/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
